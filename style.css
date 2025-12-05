@@ -1,0 +1,5 @@
+body { font-family: 'Segoe UI', sans-serif; }
+.login-card { max-width: 380px; background: #fff; }
+.logo { width: 70px; }
+.form-control { height: 45px; border-radius: 10px; }
+.btn-primary { height: 45px; border-radius: 10px; font-size: 1.1rem; }
